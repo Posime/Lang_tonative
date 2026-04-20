@@ -1,0 +1,20 @@
+[project]
+name = "lang-tonative"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+# E: Error, F: Pyflakes, I: Isort, B: Bugbear, UP: Pyupgrade
+select = ["E", "F", "I", "B", "UP", "N"]
+ignore = ["E501"]  # Ignore line-length violations
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
